@@ -11,4 +11,5 @@
 - 2026-08-20 @yanxing: add first-pr reflection by yanxing
 - 2026-08-26 @lidong: hello
 - 2026-09-01 @XiaoHong: add first-pr reflection by XiaoHong
+- 2026-12-22 @KION-GUOHENGWEI: Back to the playground with Copilot to practice committing and pushing to GitHub.
 
